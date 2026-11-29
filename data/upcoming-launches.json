@@ -1,23 +1,8 @@
 {
-  "generatedAt": "2026-11-29T02:46:04.073Z",
+  "generatedAt": "2026-11-29T11:27:16.465Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
-  "total": 12,
+  "total": 11,
   "launches": [
-    {
-      "id": "13270554-4bdb-42ae-916f-1bb54492204f",
-      "missionName": "Unknown Payload",
-      "rocket": "Long March 6C",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "launchSite": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "pad": "Launch Complex 9A",
-      "status": "Go for Launch",
-      "net": "2026-11-29T03:50:00Z",
-      "windowStart": "2026-11-29T03:46:00Z",
-      "windowEnd": "2026-11-29T04:15:00Z",
-      "missionType": "Unknown",
-      "description": "Details TBD.",
-      "mapUrl": "https://www.google.com/maps?q=38.8583,111.5802"
-    },
     {
       "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
       "missionName": "Cygnus CRS-2 NG-25",
