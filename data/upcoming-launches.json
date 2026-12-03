@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:10:56.382Z",
+  "generatedAt": "2026-12-03T15:59:10.300Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
   "total": 11,
   "launches": [
@@ -62,6 +62,36 @@
       "missionType": "Communications",
       "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
       "mapUrl": "https://www.google.com/maps?q=19.59755,110.936481"
+    },
+    {
+      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+      "missionName": "NROL-53",
+      "rocket": "Falcon 9 Block 5",
+      "provider": "SpaceX",
+      "launchSite": "Vandenberg SFB, CA, USA",
+      "pad": "Space Launch Complex 4E",
+      "status": "To Be Confirmed",
+      "net": "2026-12-10T13:50:00Z",
+      "windowStart": "2026-12-10T13:50:00Z",
+      "windowEnd": "2026-12-10T15:53:00Z",
+      "missionType": "Government/Top Secret",
+      "description": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
+      "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
+    },
+    {
+      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+      "missionName": "USSF-xxx (\"TH-4\")",
+      "rocket": "Falcon 9 Block 5",
+      "provider": "SpaceX",
+      "launchSite": "Vandenberg SFB, CA, USA",
+      "pad": "Space Launch Complex 4E",
+      "status": "To Be Confirmed",
+      "net": "2026-12-13T00:20:00Z",
+      "windowStart": "2026-12-13T00:20:00Z",
+      "windowEnd": "2026-12-13T04:20:00Z",
+      "missionType": "Government/Top Secret",
+      "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
+      "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -137,36 +167,6 @@
       "missionType": "Communications",
       "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
-    },
-    {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "missionName": "IRIDE 1",
-      "rocket": "Vega-C",
-      "provider": "Avio S.p.A",
-      "launchSite": "Guiana Space Centre, French Guiana",
-      "pad": "Ariane Launch Area 1 (ELV)",
-      "status": "To Be Determined",
-      "net": "2026-12-31T00:00:00Z",
-      "windowStart": "2026-12-31T00:00:00Z",
-      "windowEnd": "2026-12-31T00:00:00Z",
-      "missionType": "Earth Science",
-      "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
-      "mapUrl": "https://www.google.com/maps?q=5.236,-52.775"
-    },
-    {
-      "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-      "missionName": "BlackSky Gen-3 6",
-      "rocket": "Electron",
-      "provider": "Rocket Lab",
-      "launchSite": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "pad": "Unknown Pad",
-      "status": "To Be Determined",
-      "net": "2026-12-31T00:00:00Z",
-      "windowStart": "2026-12-31T00:00:00Z",
-      "windowEnd": "2026-12-31T00:00:00Z",
-      "missionType": "Earth Science",
-      "description": "BlackSky Gen-3 Earth-imaging satellites",
-      "mapUrl": null
     }
   ]
 }
