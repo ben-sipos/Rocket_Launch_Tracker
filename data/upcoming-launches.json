@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T15:59:10.300Z",
+  "generatedAt": "2026-12-04T08:54:31.077Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
-  "total": 11,
+  "total": 12,
   "launches": [
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -40,10 +40,10 @@
       "provider": "SpaceX",
       "launchSite": "Vandenberg SFB, CA, USA",
       "pad": "Space Launch Complex 4E",
-      "status": "To Be Confirmed",
-      "net": "2026-12-06T15:44:00Z",
-      "windowStart": "2026-12-06T15:44:00Z",
-      "windowEnd": "2026-12-06T16:48:00Z",
+      "status": "Go for Launch",
+      "net": "2026-12-06T15:54:00Z",
+      "windowStart": "2026-12-06T15:54:00Z",
+      "windowEnd": "2026-12-06T15:54:00Z",
       "missionType": "Communications",
       "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
       "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
@@ -70,10 +70,10 @@
       "provider": "SpaceX",
       "launchSite": "Vandenberg SFB, CA, USA",
       "pad": "Space Launch Complex 4E",
-      "status": "To Be Confirmed",
-      "net": "2026-12-10T13:50:00Z",
-      "windowStart": "2026-12-10T13:50:00Z",
-      "windowEnd": "2026-12-10T15:53:00Z",
+      "status": "Go for Launch",
+      "net": "2026-12-10T14:01:00Z",
+      "windowStart": "2026-12-10T14:01:00Z",
+      "windowEnd": "2026-12-10T15:21:00Z",
       "missionType": "Government/Top Secret",
       "description": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
       "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
@@ -167,6 +167,21 @@
       "missionType": "Communications",
       "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
+    },
+    {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "missionName": "Starlink Group 31-3 (Starship Flight 16)",
+      "rocket": "Starship V3",
+      "provider": "SpaceX",
+      "launchSite": "SpaceX Starbase, TX, USA",
+      "pad": "Orbital Launch Pad 2",
+      "status": "To Be Determined",
+      "net": "2026-12-31T00:00:00Z",
+      "windowStart": "2026-12-31T00:00:00Z",
+      "windowEnd": "2026-12-31T00:00:00Z",
+      "missionType": "Communications",
+      "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
+      "mapUrl": "https://www.google.com/maps?q=25.996770,-97.157990"
     }
   ]
 }
