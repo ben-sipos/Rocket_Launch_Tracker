@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T08:44:58.999Z",
+  "generatedAt": "2026-12-05T17:43:20.195Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
-  "total": 11,
+  "total": 12,
   "launches": [
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
@@ -167,6 +167,21 @@
       "missionType": "Communications",
       "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
+    },
+    {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "missionName": "Starlink Group 31-3 (Starship Flight 16)",
+      "rocket": "Starship V3",
+      "provider": "SpaceX",
+      "launchSite": "SpaceX Starbase, TX, USA",
+      "pad": "Orbital Launch Pad 2",
+      "status": "To Be Determined",
+      "net": "2026-12-31T00:00:00Z",
+      "windowStart": "2026-12-31T00:00:00Z",
+      "windowEnd": "2026-12-31T00:00:00Z",
+      "missionType": "Communications",
+      "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
+      "mapUrl": "https://www.google.com/maps?q=25.996770,-97.157990"
     }
   ]
 }
