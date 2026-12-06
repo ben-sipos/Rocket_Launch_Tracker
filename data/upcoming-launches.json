@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T15:10:38.322Z",
+  "generatedAt": "2026-12-06T22:26:00.559Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
-  "total": 11,
+  "total": 12,
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -167,6 +167,21 @@
       "missionType": "Communications",
       "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
       "mapUrl": "https://www.google.com/maps?q=25.996770,-97.157990"
+    },
+    {
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "missionName": "IRIDE 1",
+      "rocket": "Vega-C",
+      "provider": "Avio S.p.A",
+      "launchSite": "Guiana Space Centre, French Guiana",
+      "pad": "Ariane Launch Area 1 (ELV)",
+      "status": "To Be Determined",
+      "net": "2026-12-31T00:00:00Z",
+      "windowStart": "2026-12-31T00:00:00Z",
+      "windowEnd": "2026-12-31T00:00:00Z",
+      "missionType": "Earth Science",
+      "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
+      "mapUrl": "https://www.google.com/maps?q=5.236,-52.775"
     }
   ]
 }
