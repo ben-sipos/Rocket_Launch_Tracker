@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:42:38.525Z",
+  "generatedAt": "2026-12-07T14:38:13.343Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
   "total": 12,
   "launches": [
@@ -34,21 +34,6 @@
       "mapUrl": "https://www.google.com/maps?q=40.960482,100.298059"
     },
     {
-      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-      "missionName": "SatNet LEO Group TBD?",
-      "rocket": "Long March 12",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "launchSite": "Wenchang Space Launch Site, People's Republic of China",
-      "pad": "Commercial LC-2",
-      "status": "To Be Confirmed",
-      "net": "2026-12-10T07:00:00Z",
-      "windowStart": "2026-12-10T07:00:00Z",
-      "windowEnd": "2026-12-10T10:00:00Z",
-      "missionType": "Communications",
-      "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
-      "mapUrl": "https://www.google.com/maps?q=19.59755,110.936481"
-    },
-    {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "missionName": "NROL-53",
       "rocket": "Falcon 9 Block 5",
@@ -64,6 +49,21 @@
       "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
     },
     {
+      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+      "missionName": "Unknown Payload",
+      "rocket": "Long March 4B",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "launchSite": "Taiyuan Satellite Launch Center, People's Republic of China",
+      "pad": "Launch Complex 9",
+      "status": "Go for Launch",
+      "net": "2026-12-11T03:10:00Z",
+      "windowStart": "2026-12-11T03:03:00Z",
+      "windowEnd": "2026-12-11T03:31:00Z",
+      "missionType": "Unknown",
+      "description": "Details TBD.",
+      "mapUrl": "https://www.google.com/maps?q=38.863128,111.589567"
+    },
+    {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
       "missionName": "USSF-xxx (\"TH-4\")",
       "rocket": "Falcon 9 Block 5",
@@ -77,6 +77,21 @@
       "missionType": "Government/Top Secret",
       "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
       "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
+    },
+    {
+      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+      "missionName": "SatNet LEO Group TBD?",
+      "rocket": "Long March 12",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "launchSite": "Wenchang Space Launch Site, People's Republic of China",
+      "pad": "Commercial LC-2",
+      "status": "Go for Launch",
+      "net": "2026-12-14T07:25:00Z",
+      "windowStart": "2026-12-14T07:18:00Z",
+      "windowEnd": "2026-12-14T07:48:00Z",
+      "missionType": "Communications",
+      "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+      "mapUrl": "https://www.google.com/maps?q=19.59755,110.936481"
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -167,21 +182,6 @@
       "missionType": "Communications",
       "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
       "mapUrl": "https://www.google.com/maps?q=25.996770,-97.157990"
-    },
-    {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "missionName": "IRIDE 1",
-      "rocket": "Vega-C",
-      "provider": "Avio S.p.A",
-      "launchSite": "Guiana Space Centre, French Guiana",
-      "pad": "Ariane Launch Area 1 (ELV)",
-      "status": "To Be Determined",
-      "net": "2026-12-31T00:00:00Z",
-      "windowStart": "2026-12-31T00:00:00Z",
-      "windowEnd": "2026-12-31T00:00:00Z",
-      "missionType": "Earth Science",
-      "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
-      "mapUrl": "https://www.google.com/maps?q=5.236,-52.775"
     }
   ]
 }
