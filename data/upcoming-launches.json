@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:14:54.936Z",
+  "generatedAt": "2026-12-13T08:03:33.801Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
   "total": 12,
   "launches": [
@@ -11,7 +11,7 @@
       "launchSite": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "pad": "Unknown Pad",
       "status": "Go for Launch",
-      "net": "2026-12-13T12:15:00Z",
+      "net": "2026-12-13T12:45:00Z",
       "windowStart": "2026-12-13T12:15:00Z",
       "windowEnd": "2026-12-13T14:35:00Z",
       "missionType": "Earth Science",
