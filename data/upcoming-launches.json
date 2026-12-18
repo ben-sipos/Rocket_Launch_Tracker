@@ -1,38 +1,8 @@
 {
-  "generatedAt": "2026-12-18T11:56:36.002Z",
+  "generatedAt": "2026-12-18T17:27:13.261Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
-  "total": 12,
+  "total": 11,
   "launches": [
-    {
-      "id": "71b49ac5-941f-4804-9943-e9346877914a",
-      "missionName": "Unknown Payload",
-      "rocket": "Long March 6A",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "launchSite": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "pad": "Launch Complex 9A",
-      "status": "Go for Launch",
-      "net": "2026-12-18T17:10:00Z",
-      "windowStart": "2026-12-18T17:04:00Z",
-      "windowEnd": "2026-12-18T17:25:00Z",
-      "missionType": "Unknown",
-      "description": "Details TBD.",
-      "mapUrl": "https://www.google.com/maps?q=38.8583,111.5802"
-    },
-    {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "missionName": "Metop-SG B1",
-      "rocket": "Ariane 62",
-      "provider": "Arianespace",
-      "launchSite": "Guiana Space Centre, French Guiana",
-      "pad": "Ariane Launch Area 4",
-      "status": "To Be Confirmed",
-      "net": "2026-12-19T00:37:05Z",
-      "windowStart": "2026-12-19T00:37:05Z",
-      "windowEnd": "2026-12-19T00:37:05Z",
-      "missionType": "Earth Science",
-      "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
-      "mapUrl": "https://www.google.com/maps?q=5.256319,-52.786838"
-    },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "missionName": "Amazon Leo (LF-04)",
@@ -182,6 +152,21 @@
       "missionType": "Unknown",
       "description": "Details TBD.",
       "mapUrl": "https://www.google.com/maps?q=40.960482,100.298059"
+    },
+    {
+      "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+      "missionName": "Unknown Payload",
+      "rocket": "Smart Dragon 3",
+      "provider": "China Rocket Co. Ltd.",
+      "launchSite": "Haiyang Oriental Spaceport",
+      "pad": "Rizhao offshore launch location",
+      "status": "To Be Confirmed",
+      "net": "2026-12-27T00:00:00Z",
+      "windowStart": "2026-12-27T00:00:00Z",
+      "windowEnd": "2026-12-27T04:00:00Z",
+      "missionType": "Unknown",
+      "description": "Details TBD.",
+      "mapUrl": "https://www.google.com/maps?q=35.391667,119.598667"
     }
   ]
 }
