@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:16:06.381Z",
+  "generatedAt": "2026-12-19T00:47:11.412Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
   "total": 11,
   "launches": [
@@ -17,6 +17,21 @@
       "missionType": "Communications",
       "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
       "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736"
+    },
+    {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "missionName": "Metop-SG B1",
+      "rocket": "Ariane 62",
+      "provider": "Arianespace",
+      "launchSite": "Guiana Space Centre, French Guiana",
+      "pad": "Ariane Launch Area 4",
+      "status": "Go for Launch",
+      "net": "2026-12-20T00:36:00Z",
+      "windowStart": "2026-12-20T00:36:00Z",
+      "windowEnd": "2026-12-20T00:36:00Z",
+      "missionType": "Earth Science",
+      "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+      "mapUrl": "https://www.google.com/maps?q=5.256319,-52.786838"
     },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -77,21 +92,6 @@
       "missionType": "Unknown",
       "description": "Details TBD.",
       "mapUrl": "https://www.google.com/maps?q=40.969117,100.343333"
-    },
-    {
-      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-      "missionName": "LOXSAT 1",
-      "rocket": "Electron",
-      "provider": "Rocket Lab",
-      "launchSite": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "pad": "Unknown Pad",
-      "status": "Go for Launch",
-      "net": "2026-12-22T01:45:00Z",
-      "windowStart": "2026-12-22T01:45:00Z",
-      "windowEnd": "2026-12-22T01:45:00Z",
-      "missionType": "Technology",
-      "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
-      "mapUrl": null
     },
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
