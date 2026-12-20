@@ -1,23 +1,8 @@
 {
-  "generatedAt": "2026-12-20T18:41:59.182Z",
+  "generatedAt": "2026-12-20T22:05:33.744Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
   "total": 12,
   "launches": [
-    {
-      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "missionName": "Starlink Group 31-3 (Starship Flight 16)",
-      "rocket": "Starship V3",
-      "provider": "SpaceX",
-      "launchSite": "SpaceX Starbase, TX, USA",
-      "pad": "Orbital Launch Pad 2",
-      "status": "Go for Launch",
-      "net": "2026-12-20T21:01:29Z",
-      "windowStart": "2026-12-20T21:00:00Z",
-      "windowEnd": "2026-12-20T22:15:00Z",
-      "missionType": "Communications",
-      "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
-      "mapUrl": "https://www.google.com/maps?q=25.996770,-97.157990"
-    },
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
       "missionName": "SatNet LEO Group TBD?",
@@ -47,6 +32,21 @@
       "missionType": "Unknown",
       "description": "Details TBD.",
       "mapUrl": "https://www.google.com/maps?q=40.969117,100.343333"
+    },
+    {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "missionName": "Starlink Group 31-3 (Starship Flight 16)",
+      "rocket": "Starship V3",
+      "provider": "SpaceX",
+      "launchSite": "SpaceX Starbase, TX, USA",
+      "pad": "Orbital Launch Pad 2",
+      "status": "Go for Launch",
+      "net": "2026-12-21T21:00:00Z",
+      "windowStart": "2026-12-21T21:00:00Z",
+      "windowEnd": "2026-12-21T22:15:00Z",
+      "missionType": "Communications",
+      "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
+      "mapUrl": "https://www.google.com/maps?q=25.996770,-97.157990"
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
