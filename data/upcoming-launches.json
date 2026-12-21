@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:40:08.663Z",
+  "generatedAt": "2026-12-21T17:32:16.259Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
   "total": 11,
   "launches": [
@@ -26,7 +26,7 @@
       "launchSite": "SpaceX Starbase, TX, USA",
       "pad": "Orbital Launch Pad 2",
       "status": "Go for Launch",
-      "net": "2026-12-21T21:00:00Z",
+      "net": "2026-12-21T21:01:35Z",
       "windowStart": "2026-12-21T21:00:00Z",
       "windowEnd": "2026-12-21T22:15:00Z",
       "missionType": "Communications",
