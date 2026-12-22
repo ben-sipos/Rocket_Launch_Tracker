@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T00:00:35.810Z",
+  "generatedAt": "2026-12-22T06:30:57.428Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
-  "total": 9,
+  "total": 10,
   "launches": [
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -64,6 +64,21 @@
       "mapUrl": "https://www.google.com/maps?q=28.247059,102.029008"
     },
     {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "missionName": "BlackSky Gen-3 7",
+      "rocket": "Electron",
+      "provider": "Rocket Lab",
+      "launchSite": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "pad": "Unknown Pad",
+      "status": "To Be Confirmed",
+      "net": "2026-12-26T05:15:00Z",
+      "windowStart": "2026-12-26T05:15:00Z",
+      "windowEnd": "2026-12-26T15:00:00Z",
+      "missionType": "Earth Science",
+      "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+      "mapUrl": null
+    },
+    {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
       "missionName": "IRIDE 1",
       "rocket": "Vega-C",
@@ -95,18 +110,18 @@
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-      "missionName": "Unknown Payload",
+      "missionName": "Geely Constellation Group 07?",
       "rocket": "Smart Dragon 3",
       "provider": "China Rocket Co. Ltd.",
       "launchSite": "Haiyang Oriental Spaceport",
-      "pad": "Rizhao offshore launch location",
-      "status": "To Be Confirmed",
-      "net": "2026-12-27T00:00:00Z",
-      "windowStart": "2026-12-27T00:00:00Z",
-      "windowEnd": "2026-12-27T04:00:00Z",
-      "missionType": "Unknown",
-      "description": "Details TBD.",
-      "mapUrl": "https://www.google.com/maps?q=35.391667,119.598667"
+      "pad": "Haiyang offshore launch location",
+      "status": "Go for Launch",
+      "net": "2026-12-27T00:50:00Z",
+      "windowStart": "2026-12-27T00:41:00Z",
+      "windowEnd": "2026-12-27T01:02:00Z",
+      "missionType": "Communications",
+      "description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
+      "mapUrl": "https://www.google.com/maps?q=36.631333,121.198361"
     },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
