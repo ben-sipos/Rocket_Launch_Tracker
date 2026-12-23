@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:01:17.174Z",
+  "generatedAt": "2026-12-23T20:50:04.779Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
   "total": 11,
   "launches": [
@@ -11,7 +11,7 @@
       "launchSite": "Vandenberg SFB, CA, USA",
       "pad": "Space Launch Complex 4E",
       "status": "Go for Launch",
-      "net": "2026-12-23T20:02:00Z",
+      "net": "2026-12-23T22:49:25Z",
       "windowStart": "2026-12-23T20:02:00Z",
       "windowEnd": "2026-12-24T00:02:00Z",
       "missionType": "Communications",
@@ -34,21 +34,6 @@
       "mapUrl": "https://www.google.com/maps?q=28.247059,102.029008"
     },
     {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "missionName": "BlackSky Gen-3 7",
-      "rocket": "Electron",
-      "provider": "Rocket Lab",
-      "launchSite": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "pad": "Unknown Pad",
-      "status": "To Be Confirmed",
-      "net": "2026-12-26T05:15:00Z",
-      "windowStart": "2026-12-26T05:15:00Z",
-      "windowEnd": "2026-12-26T15:00:00Z",
-      "missionType": "Earth Science",
-      "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-      "mapUrl": null
-    },
-    {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
       "missionName": "Unknown Payload",
       "rocket": "Long March 4B",
@@ -62,6 +47,21 @@
       "missionType": "Unknown",
       "description": "Details TBD.",
       "mapUrl": "https://www.google.com/maps?q=40.960482,100.298059"
+    },
+    {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "missionName": "BlackSky Gen-3 7",
+      "rocket": "Electron",
+      "provider": "Rocket Lab",
+      "launchSite": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "pad": "Unknown Pad",
+      "status": "Go for Launch",
+      "net": "2026-12-26T12:45:00Z",
+      "windowStart": "2026-12-26T12:45:00Z",
+      "windowEnd": "2026-12-26T15:00:00Z",
+      "missionType": "Earth Science",
+      "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+      "mapUrl": null
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
@@ -94,6 +94,21 @@
       "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
     },
     {
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "missionName": "IRIDE 1",
+      "rocket": "Vega-C",
+      "provider": "Avio S.p.A",
+      "launchSite": "Guiana Space Centre, French Guiana",
+      "pad": "Ariane Launch Area 1 (ELV)",
+      "status": "Go for Launch",
+      "net": "2026-12-28T09:44:25Z",
+      "windowStart": "2026-12-28T09:44:25Z",
+      "windowEnd": "2026-12-28T09:44:25Z",
+      "missionType": "Earth Science",
+      "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+      "mapUrl": "https://www.google.com/maps?q=5.236,-52.775"
+    },
+    {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
       "missionName": "Starlink Group 15-19",
       "rocket": "Falcon 9 Block 5",
@@ -122,21 +137,6 @@
       "missionType": "Government/Top Secret",
       "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
       "mapUrl": "https://www.google.com/maps?q=62.925556,40.577778"
-    },
-    {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "missionName": "IRIDE 1",
-      "rocket": "Vega-C",
-      "provider": "Avio S.p.A",
-      "launchSite": "Guiana Space Centre, French Guiana",
-      "pad": "Ariane Launch Area 1 (ELV)",
-      "status": "To Be Determined",
-      "net": "2026-12-31T00:00:00Z",
-      "windowStart": "2026-12-31T00:00:00Z",
-      "windowEnd": "2026-12-31T00:00:00Z",
-      "missionType": "Earth Science",
-      "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-      "mapUrl": "https://www.google.com/maps?q=5.236,-52.775"
     },
     {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
