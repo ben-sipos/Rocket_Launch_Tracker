@@ -1,23 +1,8 @@
 {
-  "generatedAt": "2026-12-24T07:40:40.154Z",
+  "generatedAt": "2026-12-24T15:23:24.251Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
-  "total": 12,
+  "total": 11,
   "launches": [
-    {
-      "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
-      "missionName": "Unknown Payload",
-      "rocket": "Long March 2C",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "launchSite": "Xichang Satellite Launch Center, People's Republic of China",
-      "pad": "Launch Complex 3 (LC-3/LA-1)",
-      "status": "Go for Launch",
-      "net": "2026-12-24T14:25:00Z",
-      "windowStart": "2026-12-24T14:21:00Z",
-      "windowEnd": "2026-12-24T14:46:00Z",
-      "missionType": "Unknown",
-      "description": "Details TBD.",
-      "mapUrl": "https://www.google.com/maps?q=28.247059,102.029008"
-    },
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
       "missionName": "Unknown Payload",
