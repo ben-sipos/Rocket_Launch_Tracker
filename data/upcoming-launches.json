@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T01:07:31.540Z",
+  "generatedAt": "2026-12-24T07:40:40.154Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
-  "total": 11,
+  "total": 12,
   "launches": [
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -17,21 +17,6 @@
       "missionType": "Unknown",
       "description": "Details TBD.",
       "mapUrl": "https://www.google.com/maps?q=28.247059,102.029008"
-    },
-    {
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "missionName": "Starlink Group 15-21",
-      "rocket": "Falcon 9 Block 5",
-      "provider": "SpaceX",
-      "launchSite": "Vandenberg SFB, CA, USA",
-      "pad": "Space Launch Complex 4E",
-      "status": "Go for Launch",
-      "net": "2026-12-24T19:47:00Z",
-      "windowStart": "2026-12-24T19:47:00Z",
-      "windowEnd": "2026-12-24T23:47:00Z",
-      "missionType": "Communications",
-      "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-      "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
     },
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -62,6 +47,21 @@
       "missionType": "Earth Science",
       "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
       "mapUrl": null
+    },
+    {
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "missionName": "Starlink Group 15-21",
+      "rocket": "Falcon 9 Block 5",
+      "provider": "SpaceX",
+      "launchSite": "Vandenberg SFB, CA, USA",
+      "pad": "Space Launch Complex 4E",
+      "status": "Go for Launch",
+      "net": "2026-12-26T19:18:00Z",
+      "windowStart": "2026-12-26T19:18:00Z",
+      "windowEnd": "2026-12-26T23:18:00Z",
+      "missionType": "Communications",
+      "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+      "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
@@ -167,6 +167,21 @@
       "missionType": "Government/Top Secret",
       "description": "The IGS Optical Time Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.\r\n\r\nThe Time Diversification series include reconnaissance satellites in medium inclination LEO to improve revisiting time for specific locations.",
       "mapUrl": "https://www.google.com/maps?q=30.400938,130.97564"
+    },
+    {
+      "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+      "missionName": "SatNet LEO Group TBD?",
+      "rocket": "Long March 12",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "launchSite": "Wenchang Space Launch Site, People's Republic of China",
+      "pad": "Commercial LC-2",
+      "status": "To Be Confirmed",
+      "net": "2027-01-16T14:00:00Z",
+      "windowStart": "2027-01-16T14:00:00Z",
+      "windowEnd": "2027-01-16T18:00:00Z",
+      "missionType": "Communications",
+      "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+      "mapUrl": "https://www.google.com/maps?q=19.59755,110.936481"
     }
   ]
 }
