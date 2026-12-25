@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T07:52:55.145Z",
+  "generatedAt": "2026-12-25T15:26:43.532Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
-  "total": 11,
+  "total": 12,
   "launches": [
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -167,6 +167,21 @@
       "missionType": "Human Exploration",
       "description": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped to not carry a crew by NASA. It will instead deliver necessary cargo to the orbital laboratory and allow in-flight validation of the system upgrades implemented following the Crew Flight Test mission.",
       "mapUrl": "https://www.google.com/maps?q=28.58341025,-80.58303644"
+    },
+    {
+      "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
+      "missionName": "JSDF SDA Demonstration satellite",
+      "rocket": "Kii-based Advanced & Instant ROcket System",
+      "provider": "Space One",
+      "launchSite": "Spaceport Kii, Japan",
+      "pad": "Space One Launch Pad",
+      "status": "Go for Launch",
+      "net": "2027-01-22T06:00:00Z",
+      "windowStart": "2027-01-22T06:00:00Z",
+      "windowEnd": "2027-01-22T06:20:00Z",
+      "missionType": "Space Situational Awareness",
+      "description": "Demonstration satellite for Space Domain Awareness (SDA) observations of objects in low and high Earth orbits for the Japanese Ministry of Defense.",
+      "mapUrl": null
     }
   ]
 }
