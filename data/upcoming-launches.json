@@ -1,23 +1,8 @@
 {
-  "generatedAt": "2026-12-28T07:41:24.533Z",
+  "generatedAt": "2026-12-28T18:30:18.381Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
   "total": 11,
   "launches": [
-    {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "missionName": "IRIDE 1",
-      "rocket": "Vega-C",
-      "provider": "Avio S.p.A",
-      "launchSite": "Guiana Space Centre, French Guiana",
-      "pad": "Ariane Launch Area 1 (ELV)",
-      "status": "Go for Launch",
-      "net": "2026-12-28T09:44:25Z",
-      "windowStart": "2026-12-28T09:44:25Z",
-      "windowEnd": "2026-12-28T09:44:25Z",
-      "missionType": "Earth Science",
-      "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-      "mapUrl": "https://www.google.com/maps?q=5.236,-52.775"
-    },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
       "missionName": "USSF-494",
@@ -167,6 +152,21 @@
       "missionType": "Communications",
       "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
       "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736"
+    },
+    {
+      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+      "missionName": "NROL-195",
+      "rocket": "Falcon 9 Block 5",
+      "provider": "SpaceX",
+      "launchSite": "Vandenberg SFB, CA, USA",
+      "pad": "Space Launch Complex 4E",
+      "status": "To Be Determined",
+      "net": "2027-01-31T00:00:00Z",
+      "windowStart": "2027-01-31T00:00:00Z",
+      "windowEnd": "2027-01-31T00:00:00Z",
+      "missionType": "Government/Top Secret",
+      "description": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+      "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
     }
   ]
 }
