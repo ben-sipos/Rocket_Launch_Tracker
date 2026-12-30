@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:31:01.974Z",
+  "generatedAt": "2026-12-30T18:59:38.993Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=detailed",
   "total": 12,
   "launches": [
@@ -16,6 +16,36 @@
       "windowEnd": "2027-01-04T04:11:00Z",
       "missionType": "Government/Top Secret",
       "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+      "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
+    },
+    {
+      "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+      "missionName": "Amazon Leo (LF-05)",
+      "rocket": "Falcon 9 Block 5",
+      "provider": "SpaceX",
+      "launchSite": "Cape Canaveral SFS, FL, USA",
+      "pad": "Space Launch Complex 40",
+      "status": "To Be Confirmed",
+      "net": "2027-01-07T23:49:00Z",
+      "windowStart": "2027-01-07T23:49:00Z",
+      "windowEnd": "2027-01-08T03:06:00Z",
+      "missionType": "Communications",
+      "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+      "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736"
+    },
+    {
+      "id": "5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb",
+      "missionName": "USSF-xxx (\"R-10\")",
+      "rocket": "Falcon 9 Block 5",
+      "provider": "SpaceX",
+      "launchSite": "Vandenberg SFB, CA, USA",
+      "pad": "Space Launch Complex 4E",
+      "status": "To Be Confirmed",
+      "net": "2027-01-10T02:45:00Z",
+      "windowStart": "2027-01-10T02:45:00Z",
+      "windowEnd": "2027-01-10T06:45:00Z",
+      "missionType": "Government/Top Secret",
+      "description": "Note: USSF designation TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
       "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
     },
     {
@@ -124,21 +154,6 @@
       "mapUrl": "https://www.google.com/maps?q=5.256319,-52.786838"
     },
     {
-      "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
-      "missionName": "Amazon Leo (LF-05)",
-      "rocket": "Falcon 9 Block 5",
-      "provider": "SpaceX",
-      "launchSite": "Cape Canaveral SFS, FL, USA",
-      "pad": "Space Launch Complex 40",
-      "status": "To Be Determined",
-      "net": "2027-01-31T00:00:00Z",
-      "windowStart": "2027-01-31T00:00:00Z",
-      "windowEnd": "2027-01-31T00:00:00Z",
-      "missionType": "Communications",
-      "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
-      "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736"
-    },
-    {
       "id": "602dd99f-c8da-43cb-b984-424ce57a50de",
       "missionName": "Amazon Leo (LF-06)",
       "rocket": "Falcon 9 Block 5",
@@ -166,21 +181,6 @@
       "windowEnd": "2027-01-31T00:00:00Z",
       "missionType": "Government/Top Secret",
       "description": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-      "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
-    },
-    {
-      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-      "missionName": "Starlink Group 15-19",
-      "rocket": "Falcon 9 Block 5",
-      "provider": "SpaceX",
-      "launchSite": "Vandenberg SFB, CA, USA",
-      "pad": "Space Launch Complex 4E",
-      "status": "To Be Determined",
-      "net": "2027-01-31T00:00:00Z",
-      "windowStart": "2027-01-31T00:00:00Z",
-      "windowEnd": "2027-01-31T00:00:00Z",
-      "missionType": "Communications",
-      "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "mapUrl": "https://www.google.com/maps?q=34.632,-120.611"
     }
   ]
